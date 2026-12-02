@@ -12,8 +12,15 @@
 # release here and parks its feed entry on the branch pending-appcast/<tag> (one file,
 # item.xml). Publishing that draft is the one human step. It starts this workflow, which
 # checks the release's DMG is downloadable, moves the item into appcast.xml on main, deletes
-# the branch and deploys — so the feed never names a DMG that is not public. Both happen in
-# this one workflow because a push made with GITHUB_TOKEN starts no other workflow.
+# the branch and starts this workflow again on main to deploy — so the feed never names a DMG
+# that is not public.
+#
+# Why a second run, not a deploy job in the release's run: a push made with GITHUB_TOKEN starts
+# no other workflow (workflow_dispatch is the exception), and deploy-pages names its deployment
+# after the run's commit. In a release's run that is the commit the tag points at, which
+# predates the feed commit and is usually the commit already live, so Pages kept serving the
+# old feed while the run reported success (0.9.5 and 0.9.6, 2026-12-02). A run on main names
+# the feed commit itself.
 #
 # The site is the appcast and one static page: no scripts, no assets from elsewhere, no
 # analytics.
@@ -47,6 +54,8 @@ jobs:
     timeout-minutes: 10
     permissions:
       contents: write
+      # To start the deploy run on main.
+      actions: write
     env:
       TAG: ${{ github.event.release.tag_name }}
       RELEASE_NAME: ${{ github.event.release.name }}
@@ -111,11 +120,17 @@ jobs:
           fi
           git push origin --delete "pending-appcast/$TAG"
 
+      - name: Deploy from main
+        if: steps.pending.outputs.found == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref main
+
   deploy:
     name: Deploy the appcast
-    needs: feed
-    # After the feed job on a release; on its own for a push or by hand.
-    if: always() && (needs.feed.result == 'success' || needs.feed.result == 'skipped')
+    # Never in a release's run, whose commit is the tag's (see the top): the feed job starts
+    # a run on main instead. A push to main or a run by hand deploys main.
+    if: github.event_name != 'release'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -126,7 +141,6 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      # main, not the event's ref: on a release that is the tag, which predates the feed commit.
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
         with:
           ref: main
