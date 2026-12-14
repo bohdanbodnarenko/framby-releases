@@ -7,7 +7,38 @@
   <link rel="alternate" type="text/html" href="https://framby.app/changelog/"/>
   <icon>https://framby.app/apple-touch-icon.png</icon>
   <author><name>Bohdan Bodnarenko</name></author>
-  <updated>2026-12-03T19:49:34Z</updated>
+  <updated>2026-12-14T21:57:06Z</updated>
+  <entry>
+    <id>tag:framby.app,2026:release:0.9.9</id>
+    <title>Framby 0.9.9 beta</title>
+    <link rel="alternate" type="text/html" href="https://framby.app/changelog/#v0.9.9"/>
+    <published>2026-12-14T21:57:06Z</published>
+    <updated>2026-12-14T21:57:06Z</updated>
+    <content type="html">&lt;p&gt;This release moves licences to Framby's own licence server, so keys from the new store activate.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;New licence keys.&lt;/strong&gt; Framby now activates keys from Framby's own store, sold through Paddle. Keys look like &lt;code&gt;FRAMBY-XXXXX-XXXXX-XXXXX-XXXXX&lt;/code&gt; and arrive by email from &lt;a href=&quot;mailto:licenses@framby.app&quot;&gt;licenses@framby.app&lt;/a&gt;. Paste yours into &lt;strong&gt;Settings ▸ License&lt;/strong&gt; and click &lt;strong&gt;Activate&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Up to 3 Macs per key.&lt;/strong&gt; To move a key to another Mac, choose &lt;strong&gt;Deactivate This Mac&lt;/strong&gt; on the old one first.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Works offline once activated.&lt;/strong&gt; Framby contacts the licence server only when you click Activate, Check License or Deactivate This Mac, and it sends only the key and a label for this Mac (its model and four random characters). Nothing you capture ever leaves your Mac.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Lost your key?&lt;/strong&gt; &lt;a href=&quot;https://store.framby.app/resend&quot;&gt;https://store.framby.app/resend&lt;/a&gt; emails it to you again.&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
+  <entry>
+    <id>tag:framby.app,2026:release:0.9.8</id>
+    <title>Framby 0.9.8 beta</title>
+    <link rel="alternate" type="text/html" href="https://framby.app/changelog/#v0.9.8"/>
+    <published>2026-12-07T08:50:07Z</published>
+    <updated>2026-12-07T08:50:07Z</updated>
+    <content type="html">&lt;p&gt;This release makes Framby quieter after you act, and teaches coding agents to use it.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Cards leave when they're done.&lt;/strong&gt; Copy, Pin, Copy Text and Copy for Agent hand the capture off, so its card now goes away once the action works, as macOS's own thumbnail does. It isn't deleted: &lt;strong&gt;Restore Recently Closed&lt;/strong&gt; brings it back, and &lt;strong&gt;⌥-Copy&lt;/strong&gt; keeps the card. If a copy fails, the card stays and says why.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Notices go by themselves.&lt;/strong&gt; A message with nothing to press, such as &quot;No text found&quot;, disappears after 5 seconds. Errors that offer a way out still wait for you, and Undo stays on offer for 5 seconds.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A smaller close button.&lt;/strong&gt; Messages now close with a small &lt;strong&gt;×&lt;/strong&gt; instead of a Dismiss button. Esc still works, and VoiceOver still reads it as Dismiss.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Undo after Trash where you'd look.&lt;/strong&gt; &quot;Moved to Trash · Undo&quot; for the last card now appears in the Quick Access corner, not across the top of the screen.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A guide for coding agents.&lt;/strong&gt; &lt;code&gt;framby skill&lt;/code&gt; now teaches an agent such as Claude Code to take screenshots, read text off the screen, pick colours and record through the &lt;code&gt;framby&lt;/code&gt; command, and what to do when you cancel or deny. Install it with &lt;code&gt;mkdir -p ~/.claude/skills/framby &amp;amp;&amp;amp; framby skill &amp;gt; ~/.claude/skills/framby/SKILL.md&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
   <entry>
     <id>tag:framby.app,2026:release:0.9.7</id>
     <title>Framby 0.9.7 beta</title>
