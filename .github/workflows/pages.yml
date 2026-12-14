@@ -32,10 +32,10 @@ on:
     types: [published]
   push:
     branches: [main]
-    paths:
-      - appcast.xml
-      - index.html
-      - .github/workflows/pages.yml
+    # Every file is the site (built in the private repository, `make site-sync`), except the
+    # README; the appcast is one of them.
+    paths-ignore:
+      - README.md
   workflow_dispatch:
 
 # One run at a time, and never cancel one halfway: two releases published together are
@@ -151,7 +151,8 @@ jobs:
       - name: Assemble the site
         run: |
           mkdir -p _site
-          cp appcast.xml index.html _site/
+          rsync -a --exclude /.git --exclude /.github --exclude /README.md --exclude /_site ./ _site/
+          test -f _site/appcast.xml
 
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
 

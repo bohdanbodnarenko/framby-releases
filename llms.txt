@@ -1,0 +1,37 @@
+# Framby
+
+> Framby is a native macOS app to capture, mark up, record, edit and find anything on your screen. Nothing you capture leaves your Mac: there is no account, no cloud and no upload feature. $29, a one-time purchase for up to 3 Macs, with a 14-day free trial. macOS 14 or later · Apple silicon.
+
+Framby lives in the menu bar and can take over the system screenshot shortcuts.
+
+- Capture: an area, a window or a full screen, the last area again, scrolling pages stitched into one image, a self-timer, a frozen screen, a colour picker, and the text in any area (on-device text recognition).
+- After a capture: a card in the corner to copy, save, drag, pin, annotate or share it.
+- Annotate: arrows, shapes, text, counters, highlighter, blur, backgrounds and window frames.
+- Pin any capture on top of every window.
+- Record the screen, a window or an area, with microphone, system audio and camera, as video or GIF. Every take opens in a built-in studio, already zoomed where you clicked.
+- History: every capture, searchable by the words inside it, with folders, tags and reminders.
+- Automation: a `framby` command-line tool, a `framby://` URL scheme and Shortcuts actions, one command set for all three. Scripts written for CleanShot X's URL scheme keep working.
+- Briefs for coding agents: a recording folded into a few keyframes, a contact sheet and a summary of what was said and done at each, made on the Mac. Copy for Agent on a recording's card puts it on the clipboard; `framby brief` prints it in a terminal.
+
+Privacy: Framby goes online for four things only, each started by you or switched off in Settings: the update check, licence activation, a speech model macOS installs, and an optional image-tag model. None of them sends anything you captured.
+
+Pricing: $29 once, for up to 3 Macs. Free updates for every 1.x release. 30-day refunds.
+
+## For coding agents
+
+If you are an agent on a Mac where Framby is installed, install its skill: it explains how to read a brief and how to use the `framby` command to capture, read and record the screen, with the exit codes and which commands wait for the person at the Mac.
+
+- [The Framby agent skill](https://framby.app/skills/framby/SKILL.md): the same text `framby skill` prints
+- Install it: `npx skills add bohdanbodnarenko/framby-releases`, or `mkdir -p ~/.claude/skills/framby && framby skill > ~/.claude/skills/framby/SKILL.md`
+- `framby help` lists every command, `framby help <command>` its options. The CLI is installed from Framby's Settings ▸ Advanced.
+
+## Pages
+
+- Download: not published yet.
+- [Home](https://framby.app/): features, screenshots and pricing
+- [Changelog](https://framby.app/changelog/): what each release added and fixed
+- [Privacy policy](https://framby.app/privacy/)
+- [Support](https://framby.app/support/): support@framby.app
+- [Terms and licence agreement](https://framby.app/terms/)
+- [Refunds](https://framby.app/refunds/)
+- [Press kit](https://framby.app/press/)

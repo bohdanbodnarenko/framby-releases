@@ -1,0 +1,21 @@
+# Cloudflare Pages response headers (docs/21 §9). No inline styles or scripts anywhere, so
+# the CSP needs no 'unsafe-inline'; the JSON-LD block is data and is never executed.
+# A header set by two matching rules is joined with a comma, so each is set once.
+# The appcast keeps the type Pages gives .xml: Cloudflare's _headers documentation does not
+# say a Content-Type override is honoured, and Sparkle parses the feed whatever its type.
+# HSTS for clients without the preload list (curl, older stacks): two years, subdomains too.
+# The whole .app TLD is already preloaded with subdomains in browsers, so includeSubDomains
+# costs nothing; `preload` is left out because the TLD entry already covers framby.app.
+/*
+  Content-Security-Policy: default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; media-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+  Cross-Origin-Opener-Policy: same-origin
+  Strict-Transport-Security: max-age=63072000; includeSubDomains
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+/appcast.xml
+  Cache-Control: public, max-age=300
+/changelog/feed.xml
+  Cache-Control: public, max-age=300

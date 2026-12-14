@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>tag:framby.app,2026:changelog</id>
+  <title>Framby changelog</title>
+  <subtitle>What each Framby release added, fixed and made faster.</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://framby.app/changelog/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://framby.app/changelog/"/>
+  <icon>https://framby.app/apple-touch-icon.png</icon>
+  <author><name>Bohdan Bodnarenko</name></author>
+  <updated>2026-12-03T19:49:34Z</updated>
+  <entry>
+    <id>tag:framby.app,2026:release:0.9.7</id>
+    <title>Framby 0.9.7 beta</title>
+    <link rel="alternate" type="text/html" href="https://framby.app/changelog/#v0.9.7"/>
+    <published>2026-12-03T19:49:34Z</published>
+    <updated>2026-12-03T19:49:34Z</updated>
+    <content type="html">&lt;p&gt;This release makes recording quicker to start and editing quicker to finish.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Record in one step.&lt;/strong&gt; On the capture bar, hold &lt;strong&gt;⇧&lt;/strong&gt; and Area, Window and Screen turn red and record instead of capture: &lt;strong&gt;⇧A&lt;/strong&gt; records an area, &lt;strong&gt;⇧W&lt;/strong&gt; the window you click, &lt;strong&gt;⇧F&lt;/strong&gt; the whole display under the pointer. The countdown still lets you switch the microphone, system audio and camera on or off.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Return records again.&lt;/strong&gt; When you last recorded, Return on the capture bar records the same window, area or display again, and the Record button shows which.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Copy and Save are much faster.&lt;/strong&gt; With a background and shadow on, copying or saving an edited screenshot takes about a fifth of the time it did, and the Long and Glow shadows up to a tenth. The editor no longer pauses while the image is prepared.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Sharper exports.&lt;/strong&gt; A screenshot with a background now lands exactly on the pixel grid, so its text is as crisp in the export as in the capture.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A smoother video timeline.&lt;/strong&gt; Dragging zooms, trimming clips and moving sliders in the video editor do less work on long recordings.&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
+  <entry>
+    <id>tag:framby.app,2026:release:0.9.6</id>
+    <title>Framby 0.9.6 beta</title>
+    <link rel="alternate" type="text/html" href="https://framby.app/changelog/#v0.9.6"/>
+    <published>2026-12-02T22:25:56Z</published>
+    <updated>2026-12-02T22:25:56Z</updated>
+    <content type="html">&lt;p&gt;This release makes updates arrive on their own.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Updates find you.&lt;/strong&gt; Framby now checks for updates when a check is due, not a day after each launch, so a Mac that restarts or sleeps every day still hears about new versions. It catches up shortly after launch or wake if a check was missed.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Choose how often.&lt;/strong&gt; Settings ▸ Updates has a new &lt;strong&gt;Check every&lt;/strong&gt; menu: every hour, day (the default) or week.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Updates download by themselves.&lt;/strong&gt; With &lt;strong&gt;Download updates automatically&lt;/strong&gt; on (the default), a new version downloads quietly, the menu bar icon shows a dot, and &lt;strong&gt;Update to…&lt;/strong&gt; installs it and relaunches. If you'd rather wait, it installs the next time you quit Framby.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Your edits are safe during an update.&lt;/strong&gt; If the editor is open when an update installs on quit, it closes first and asks about unsaved changes, as it always does.&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
+  <entry>
+    <id>tag:framby.app,2026:release:0.9.5</id>
+    <title>Framby 0.9.5 beta</title>
+    <link rel="alternate" type="text/html" href="https://framby.app/changelog/#v0.9.5"/>
+    <published>2026-12-02T17:48:46Z</published>
+    <updated>2026-12-02T17:48:46Z</updated>
+    <content type="html">&lt;p&gt;This release is about trust and polish: nothing is deleted without telling you first, and everything works from the keyboard.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Nothing disappears without warning.&lt;/strong&gt; History's size limit never deletes a capture that exists only in History; it moves older captures to the Trash and tells you how many. Changing a retention setting shows what it would remove before it does, and &lt;strong&gt;Reset All Settings&lt;/strong&gt; keeps your History and its limits.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Move to Trash means the Trash.&lt;/strong&gt; In History, Move to Trash now moves your own file (and its editable &lt;code&gt;.framby&lt;/code&gt; project) to the Trash, so Put Back works. When the file is open, it says &lt;strong&gt;Remove from History&lt;/strong&gt; instead. ⌘Z brings captures back.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;History, rebuilt.&lt;/strong&gt; Click, ⇧-click and ⌘-click as in Finder, drag a selection rectangle, and use the arrow keys. Rename any capture in place (⌘R or a second click), share several at once, and manage tags from the sidebar.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Redactions stay redacted.&lt;/strong&gt; Dragging a capture's name out of the editor's title bar now hands over the edited image, never the original underneath your blur.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Better selections.&lt;/strong&gt; Return captures the window you reached with Tab, Escape steps back one level at a time, a typed size places a selection you can still adjust, and the aspect lock holds while you resize. Press &lt;strong&gt;?&lt;/strong&gt; on the selection screen to see every key.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A colour picked is a colour shown.&lt;/strong&gt; The colour picker shows a swatch and lets you copy the value in other formats.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Recording you can rely on.&lt;/strong&gt; A recording that hits a problem is kept, not deleted. A long notice no longer pushes the Stop button off the bar, the level meter follows your microphone, and the microphone is on by default once you've allowed it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Studio editing feels right.&lt;/strong&gt; Each slider drag or canvas drag is one undo step, the trim bars trim, short clips can be grabbed, and a zoomed timeline follows the playhead. Find Cuts reuses your transcript and keeps your corrections. Copy, paste and duplicate zooms and text with ⌘C, ⌘V and ⌘D.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Caption files only when you ask.&lt;/strong&gt; Exporting a movie writes .srt, .vtt and .txt files beside it only if you choose to, and never over a file that's already there.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The editor remembers.&lt;/strong&gt; It opens on the tool you last drew with, undo names each step (&quot;Undo Padding&quot;), and there's a new &lt;strong&gt;Format ▸ Font&lt;/strong&gt; menu and &lt;strong&gt;File ▸ Revert To Saved&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Long tasks show progress.&lt;/strong&gt; Installing the speech model, exporting diagnostics and exporting audio show progress and a Cancel button, and keep going if you close the window.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Keyboard and VoiceOver.&lt;/strong&gt; Focus Quick Access now reaches every floating panel: cards, banners, text results and the licence prompt. Nothing times out while VoiceOver is running.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Clearer setup.&lt;/strong&gt; After you allow Screen Recording, onboarding offers &lt;strong&gt;Restart Framby&lt;/strong&gt; instead of a way to skip the permission it just asked for.&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
+  <entry>
+    <id>tag:framby.app,2026:release:0.9.4</id>
+    <title>Framby 0.9.4 beta</title>
+    <link rel="alternate" type="text/html" href="https://framby.app/changelog/#v0.9.4"/>
+    <published>2026-12-01T10:44:27Z</published>
+    <updated>2026-12-01T10:44:27Z</updated>
+    <content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Take screenshots while you record.&lt;/strong&gt; Area, window and full-screen captures, Capture Text and the colour picker all work during a recording, which keeps going while you capture.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Switch to Capture Text without starting over.&lt;/strong&gt; While you select an area, press &lt;strong&gt;T&lt;/strong&gt; to read the text in it instead. The selection you drew stays.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Know how long an export will take.&lt;/strong&gt; Once you have exported a movie or GIF of the same kind, the export window says roughly how long the next one will take, and the time left no longer jumps around.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Name captures as you take them.&lt;/strong&gt; Turn on &lt;strong&gt;Ask for a name after each capture&lt;/strong&gt; in Settings ▸ General to type a name over the card. Escape keeps the usual name.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Find a screenshot by website.&lt;/strong&gt; Turn on &lt;strong&gt;Record the page address of browser windows&lt;/strong&gt; in Settings ▸ History, and History remembers which page a Chrome, Edge, Brave or Vivaldi capture came from. Search with &lt;code&gt;site:&lt;/code&gt;, for example &lt;code&gt;site:github.com&lt;/code&gt;. Private windows are skipped, and nothing leaves your Mac.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Smoother recordings.&lt;/strong&gt; History waits until you finish recording before it reads new captures, leaving more of your Mac to the recording.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Redactions in Studio&lt;/strong&gt; can be switched off, switched back on or deleted all at once from the redaction track's menu.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Auto-redact from the menu bar.&lt;/strong&gt; In the editor, choose &lt;strong&gt;Edit ▸ Auto-redact…&lt;/strong&gt; or press ⇧⌘R.&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
+  <entry>
+    <id>tag:framby.app,2026:release:0.9.3</id>
+    <title>Framby 0.9.3 beta</title>
+    <link rel="alternate" type="text/html" href="https://framby.app/changelog/#v0.9.3"/>
+    <published>2026-11-30T13:18:40Z</published>
+    <updated>2026-11-30T13:18:40Z</updated>
+    <content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Faster GIF export.&lt;/strong&gt; Turning a recording into a GIF is about three times faster, with exactly the same result.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Faster scrolling capture.&lt;/strong&gt; Pages that are hard to line up, such as Terminal scrollback and long lists, stitch up to twelve times faster.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;No more stutters&lt;/strong&gt; when you use Capture Text, Auto-redact or Remove Background, or paste an image from the clipboard.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;History finds text in all your screenshots.&lt;/strong&gt; Recent recordings could stop older screenshots from being indexed for search. They are indexed now.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;More dependable everywhere.&lt;/strong&gt; Dozens of fixes for things that could go wrong when you act quickly: cancelling a drag, closing a window mid-export, a permission prompt during a recording, or reopening a card. Each now ends cleanly.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Your licence stays put.&lt;/strong&gt; A brief network problem while checking a licence no longer locks or removes it.&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
+  <entry>
+    <id>tag:framby.app,2026:release:0.9.2</id>
+    <title>Framby 0.9.2 beta</title>
+    <link rel="alternate" type="text/html" href="https://framby.app/changelog/#v0.9.2"/>
+    <published>2026-11-22T13:00:32Z</published>
+    <updated>2026-11-22T13:00:32Z</updated>
+    <content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Move clips in Studio.&lt;/strong&gt; Drag a clip along the timeline to put it somewhere else; a bar shows where it will land, and one Undo puts it back.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The camera bubble moves again.&lt;/strong&gt; Drag the bubble to place it; only its corner grip resizes it, and it no longer jumps on the first drag.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Stickers and cursors are easier to adjust.&lt;/strong&gt; After you place one, its handles resize and rotate it straight away.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Recording picks up where it left off.&lt;/strong&gt; If Framby needed Screen Recording permission and macOS restarted it, it now starts the capture you asked for once it is back.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Clearer captions errors.&lt;/strong&gt; When Generate Captions cannot run, it says why and offers the fix, and the message can be closed.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Smoother preview&lt;/strong&gt; when the camera layout changes during a zoom.&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
+  <entry>
+    <id>tag:framby.app,2026:release:0.9.1</id>
+    <title>Framby 0.9.1 beta</title>
+    <link rel="alternate" type="text/html" href="https://framby.app/changelog/#v0.9.1"/>
+    <published>2026-11-21T18:04:01Z</published>
+    <updated>2026-11-21T18:04:01Z</updated>
+    <content type="html">&lt;ul&gt;
+&lt;li&gt;A new install window: open the disk image and drag Framby along the arrow into Applications.&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
+  <entry>
+    <id>tag:framby.app,2026:release:0.9.0</id>
+    <title>Framby 0.9.0 beta</title>
+    <link rel="alternate" type="text/html" href="https://framby.app/changelog/#v0.9.0"/>
+    <published>2026-11-21T17:26:07Z</published>
+    <updated>2026-11-21T17:26:07Z</updated>
+    <content type="html">&lt;p&gt;The first Framby beta: screenshots and screen recordings for macOS, made on your Mac and kept there.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Screenshots of an area, a window or the whole screen, scrolling captures and copied text.&lt;/li&gt;
+&lt;li&gt;An editor for arrows, text, highlights and blur.&lt;/li&gt;
+&lt;li&gt;Screen recording with an editor for zooms, trims and captions.&lt;/li&gt;
+&lt;li&gt;Pins, and a searchable history of everything you capture.&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
+</feed>
