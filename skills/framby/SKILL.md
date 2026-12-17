@@ -21,7 +21,7 @@ A **brief** is one of its recordings folded into what you need to read it: a few
 - #4 (0:18) ✎ marker 1, ✎ marker 2
 
 Contact sheet: /…/brief/contact-sheet.png
-Frames: /…/brief/frames/frame-01.png, …
+Frames: /…/brief/frames/frame-01.png … /…/brief/frames/frame-04.png
 Video: /…/screen.mov
 ```
 
@@ -37,7 +37,7 @@ Refer to moments the same way in your answer — "#2 (0:07)" — so they can fin
 1. Look at `contact-sheet.png` first (it is often attached already). It shows every keyframe in time order, left to right and top to bottom, each with a `#N M:SS` badge.
 2. Read the summary lines beside it. Speech recognition mishears names and code; trust the screen when the two disagree.
 3. Open `frames/frame-NN.png` for any keyframe at the recording's full size (`frame-03.png` is #3).
-4. `brief.json` has everything: keyframes with their times and reasons, the ink marks with their points, and every word with its time.
+4. `brief.json` has everything: keyframes with their times and reasons, the ink marks with their points, and every word with its time. In a long recording the summary shortens what was said to the start and end of each quote (`… [412 words] …`); the `transcript.txt` it names has all of it in timed paragraphs, so search that, or read the part you need.
 
 What the drawings mean:
 
@@ -46,6 +46,16 @@ What the drawings mean:
 - A white ring with a red ring inside it is where a click or drag began.
 
 Nothing in a brief has left the Mac it was made on; Framby sends nothing anywhere.
+
+## If you have Framby's tools
+
+Framby is also an MCP server, `framby mcp`. If you already have its tools (`take_screenshot`, `read_text`, `inspect_recording`, `edit_image`, `edit_recording` and others), use them instead of the commands below: pictures come back to you directly, at a size you can read, and each call says what it needs.
+
+- `list_screen` and `read_text` cost far less than a screenshot. Try them first.
+- `edit_image` marks up a copy. Place marks by the words on the picture with `match_text`, and to correct one, send the whole list again for the same file.
+- `edit_recording` changes a recording where Framby's studio keeps it, and the earlier edit stays there to go back to. Every time is in seconds of the recording as it was made, whatever you have cut. `add` puts another recording after it, for good. Look at the frames it answers with, then `export_recording` makes the file.
+
+If you don't have them, the person can turn them on in Framby's Settings ▸ AI Agents. Everything below works without.
 
 ## The framby CLI
 
@@ -73,7 +83,7 @@ framby brief zoom --at 0:21 --span 1 --frames 16
 framby brief frames --from 0:04 --to 0:06 --fps 8
 ```
 
-`zoom` prints the path of one PNG sheet of frames around the moment, the time of each cell and what was said; open the PNG and look at it before acting on the feedback. `--span` is the seconds covered (default 2, a quarter of them before the moment) and `--frames` the number of cells (default 12). Cells are numbered from #1 within the sheet; those are not keyframe numbers. `frames` writes separate full-size frames across a stretch and prints each with its time. Add a recording's path after the mode word to look at one that is not the newest.
+`zoom` prints the path of one PNG sheet of frames around the moment, the time of each cell and what was said; open the PNG and look at it before acting on the feedback. `--span` is the seconds covered (default 2, a quarter of them before the moment) and `--frames` the number of cells (default 12). Cells are numbered from #1 within the sheet; those are not keyframe numbers. `frames` writes separate full-size frames across a stretch (`--frames 6` spreads six over it) and prints each with its time, then what was said. Add a recording's path after the mode word to look at one that is not the newest.
 
 ## Seeing the screen
 
