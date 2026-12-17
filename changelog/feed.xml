@@ -7,7 +7,23 @@
   <link rel="alternate" type="text/html" href="https://framby.app/changelog/"/>
   <icon>https://framby.app/apple-touch-icon.png</icon>
   <author><name>Bohdan Bodnarenko</name></author>
-  <updated>2026-12-17T10:03:32Z</updated>
+  <updated>2026-12-17T21:19:32Z</updated>
+  <entry>
+    <id>tag:framby.app,2026:release:0.10.1</id>
+    <title>Framby 0.10.1 beta</title>
+    <link rel="alternate" type="text/html" href="https://framby.app/changelog/#v0.10.1"/>
+    <published>2026-12-17T21:19:32Z</published>
+    <updated>2026-12-17T21:19:32Z</updated>
+    <content type="html">&lt;p&gt;This release makes Framby a lot quieter.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Nothing pops up when things go as you asked.&lt;/strong&gt; Saving, copying, tagging, keeping, setting a reminder and beautifying no longer show a message. You still get one for a problem, for something you can undo, and for work that took a while.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Quick work stays quiet.&lt;/strong&gt; “Compressing…” and messages like it appear only if the work takes longer than a moment.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Nothing repeats itself.&lt;/strong&gt; When History reaches its size limit, or a recording starts without the permission the key overlay needs, Framby says so once, not every time. After the trial, the full sheet appears once each time you open Framby, then a short line that goes away by itself.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;No more blue outline.&lt;/strong&gt; Messages, capture cards and the trial sheet no longer appear with a blue outline. It now shows only when you reach them from the keyboard.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Your keyboard stays yours.&lt;/strong&gt; Messages and cards no longer take the keyboard from the app you are working in unless you click them or ask for them, and a message no longer stays on screen because it had the keyboard.&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
   <entry>
     <id>tag:framby.app,2026:release:0.10.0</id>
     <title>Framby 0.10.0 beta</title>
