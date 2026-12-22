@@ -7,7 +7,23 @@
   <link rel="alternate" type="text/html" href="https://framby.app/changelog/"/>
   <icon>https://framby.app/apple-touch-icon.png</icon>
   <author><name>Bohdan Bodnarenko</name></author>
-  <updated>2026-12-22T10:36:41Z</updated>
+  <updated>2026-12-22T20:56:41Z</updated>
+  <entry>
+    <id>tag:framby.app,2026:release:0.11.1</id>
+    <title>Framby 0.11.1 beta</title>
+    <link rel="alternate" type="text/html" href="https://framby.app/changelog/#v0.11.1"/>
+    <published>2026-12-22T20:56:41Z</published>
+    <updated>2026-12-22T20:56:41Z</updated>
+    <content type="html">&lt;p&gt;It fixes a crop in the studio that could show what you had cut off, makes 3D something you will want to use, and brings new sounds.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;What you crop away stays away.&lt;/strong&gt; If you cropped a recording and then chose another shape, such as 9:16 or square, a frame that follows the pointer could move outside your crop and show what you had cut off. A magnifier at the edge of a crop could do the same. Now nothing outside your crop is ever in the video.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;3D that flatters.&lt;/strong&gt; The old 3D turned your screen much too far. Now it turns a little, seen as if from further away, so text stays easy to read.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;3D is part of the zoom.&lt;/strong&gt; Click a zoom in the studio and choose &lt;strong&gt;3D&lt;/strong&gt;: Subtle, Medium or Strong. The screen turns as the camera goes in and is flat again as it leaves, and Framby picks the side for you. Want it everywhere? Choose &lt;strong&gt;Effects ▸ Zoom ▸ 3D in Every Zoom&lt;/strong&gt;. It is off until you do.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;3D for screenshots, by picture.&lt;/strong&gt; Choose a look from small pictures of it instead of starting from sliders. The looks are gentler here too.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;New sounds.&lt;/strong&gt; The shutter, the timer, starting and stopping a recording, and the studio's clicks are now one family of soft glass notes. You can still turn them off in &lt;strong&gt;Settings ▸ General&lt;/strong&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
   <entry>
     <id>tag:framby.app,2026:release:0.11.0</id>
     <title>Framby 0.11.0 beta</title>
