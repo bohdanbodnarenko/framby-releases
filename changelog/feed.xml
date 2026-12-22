@@ -7,7 +7,28 @@
   <link rel="alternate" type="text/html" href="https://framby.app/changelog/"/>
   <icon>https://framby.app/apple-touch-icon.png</icon>
   <author><name>Bohdan Bodnarenko</name></author>
-  <updated>2026-12-17T21:19:32Z</updated>
+  <updated>2026-12-22T10:36:41Z</updated>
+  <entry>
+    <id>tag:framby.app,2026:release:0.11.0</id>
+    <title>Framby 0.11.0 beta</title>
+    <link rel="alternate" type="text/html" href="https://framby.app/changelog/#v0.11.0"/>
+    <published>2026-12-22T10:36:41Z</published>
+    <updated>2026-12-22T10:36:41Z</updated>
+    <content type="html">&lt;p&gt;This release is about recordings: the pointer, the zooms, and how a new recording looks before you touch it.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Zooms that know what you are doing.&lt;/strong&gt; Suggested zooms now stay while you type, drag or work in one place, and leave when you are finished. Before, they went out soon after each click and often came straight back. The camera moves far less, and more of what you do is in the picture.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A calmer camera.&lt;/strong&gt; When it follows the pointer, it holds still while you work and moves with the pointer when you go somewhere new, so it is there on time. In vertical and square videos, suggested zooms follow the pointer too.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A big, beautiful pointer.&lt;/strong&gt; In your next recordings, the studio's Cursor panel makes the pointer up to four times larger, in one of ten styles, with a new white arrow among them.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;What you share is what you saw.&lt;/strong&gt; Copy, drag or share a recording from its card or from History, and the video has the pointer, your camera and anything you drew in it, with no trip to the studio first. Opened a recording in the studio? Then you share it the way the studio showed it, edits and all. &lt;strong&gt;Copy Original&lt;/strong&gt;, in the card's right-click menu, still gives you the recording at its full size.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;That pointer is where your hand was.&lt;/strong&gt; The smooth pointer the studio draws used to trail a little behind, so a button could light up before the pointer reached it. Now they meet. Clicks and keys in new recordings are also timed more exactly.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Clean cuts.&lt;/strong&gt; Where you cut a recording, the pointer and the camera go straight to where the next part begins instead of sliding across.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;New recordings look finished.&lt;/strong&gt; They open on a background made from their own colours, with rounded corners and a shadow. Prefer them plain? Choose &lt;strong&gt;As Recorded&lt;/strong&gt; in the Background panel and turn on &lt;strong&gt;Use for new recordings&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Rotate a sideways recording&lt;/strong&gt;, such as one from an iPhone, a quarter turn with no loss of quality.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Loops that don't jump.&lt;/strong&gt; &lt;strong&gt;Return to start at the end&lt;/strong&gt; brings the pointer back to where it began, for GIFs that play over and over.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Turn that pointer&lt;/strong&gt; with &lt;strong&gt;Angle&lt;/strong&gt; in the Cursor panel, and hear the sound as you drag through a recording with &lt;strong&gt;View ▸ Sound While Scrubbing&lt;/strong&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
   <entry>
     <id>tag:framby.app,2026:release:0.10.1</id>
     <title>Framby 0.10.1 beta</title>
