@@ -1,0 +1,12 @@
+    <item>
+      <title>Version 0.11.1</title>
+      <pubDate>Tue, 22 Dec 2026 17:01:02 +0000</pubDate>
+      <sparkle:version>1630</sparkle:version>
+      <sparkle:shortVersionString>0.11.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <enclosure url="https://github.com/bohdanbodnarenko/framby-releases/releases/download/v0.11.1-b1630/Framby-0.11.1.dmg"
+                 type="application/octet-stream"
+                 sparkle:edSignature="aFAnAxDZwAiyVgouR91NYLgmviQdp/2aFbx8kyKcJjujxkStftTRtEN1/7yQHWk/Mbo96+tSDOfhW3s0yLJGAw=="
+                 length="18687730" />
+    </item>
