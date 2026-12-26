@@ -25,6 +25,18 @@
     <description>Updates for Framby, the native macOS screen-capture app.</description>
     <language>en</language>
     <item>
+      <title>Version 0.11.2</title>
+      <pubDate>Sat, 26 Dec 2026 13:52:47 +0000</pubDate>
+      <sparkle:version>1682</sparkle:version>
+      <sparkle:shortVersionString>0.11.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <enclosure url="https://github.com/bohdanbodnarenko/framby-releases/releases/download/v0.11.2-b1682/Framby-0.11.2.dmg"
+                 type="application/octet-stream"
+                 sparkle:edSignature="w6lbfoL4M8mt5th87c8MnmVj8AnOqF5cwQ0PonHDdOfusg5npjG+zgHZs9YbacVkf2/zwEwSigPsb3F/1DJ7CA=="
+                 length="17542402" />
+    </item>
+    <item>
       <title>Version 0.11.1</title>
       <pubDate>Tue, 22 Dec 2026 20:55:40 +0000</pubDate>
       <sparkle:version>1635</sparkle:version>
