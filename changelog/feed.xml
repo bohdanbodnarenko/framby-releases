@@ -7,7 +7,21 @@
   <link rel="alternate" type="text/html" href="https://framby.app/changelog/"/>
   <icon>https://framby.app/apple-touch-icon.png</icon>
   <author><name>Bohdan Bodnarenko</name></author>
-  <updated>2026-12-26T14:13:04Z</updated>
+  <updated>2026-12-26T21:17:36Z</updated>
+  <entry>
+    <id>tag:framby.app,2026:release:0.11.3</id>
+    <title>Framby 0.11.3 beta</title>
+    <link rel="alternate" type="text/html" href="https://framby.app/changelog/#v0.11.3"/>
+    <published>2026-12-26T21:17:36Z</published>
+    <updated>2026-12-26T21:17:36Z</updated>
+    <content type="html">&lt;p&gt;It repairs a privacy fault, so please install it if you cover things in your screenshots.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;The floating card no longer keeps the uncovered picture.&lt;/strong&gt; While a card still said Not Saved, you could annotate its capture from History, with &lt;strong&gt;Edit Last Capture&lt;/strong&gt; or from a pin. The card then stayed on screen with the picture as it was, and sharing from it gave out what you had covered. Framby now opens the capture itself, and its card goes away.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Restore Recently Closed brings back your edit.&lt;/strong&gt; After you annotate a capture and press ⌘S, the restored card shows the annotated picture. Before, it showed the original.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Always Allow for coding tools.&lt;/strong&gt; Some coding tools have a web browser built in, and Framby asked again each time one of them sent it a command. You can now choose &lt;strong&gt;Always Allow&lt;/strong&gt;. Commands and links are allowed separately, so allowing commands does not let a web page control Framby. A tool you always allow can also read your recordings. Framby still asks before it starts a recording or captures something you don't select yourself. Web browsers are still asked about every time.&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
   <entry>
     <id>tag:framby.app,2026:release:0.11.2</id>
     <title>Framby 0.11.2 beta</title>
