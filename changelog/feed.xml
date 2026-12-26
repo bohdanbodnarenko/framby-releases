@@ -7,7 +7,23 @@
   <link rel="alternate" type="text/html" href="https://framby.app/changelog/"/>
   <icon>https://framby.app/apple-touch-icon.png</icon>
   <author><name>Bohdan Bodnarenko</name></author>
-  <updated>2026-12-22T20:56:41Z</updated>
+  <updated>2026-12-26T14:13:04Z</updated>
+  <entry>
+    <id>tag:framby.app,2026:release:0.11.2</id>
+    <title>Framby 0.11.2 beta</title>
+    <link rel="alternate" type="text/html" href="https://framby.app/changelog/#v0.11.2"/>
+    <published>2026-12-26T14:13:04Z</published>
+    <updated>2026-12-26T14:13:04Z</updated>
+    <content type="html">&lt;p&gt;It is a long list of repairs, found by going through the app by hand on macOS 14, 15 and 27. Text in large pictures is now found, the keyboard stays with the app you are using, and one new button copies a picture and clears it away.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Text in large pictures is found.&lt;/strong&gt; On big displays and long pages, Framby missed whole lines: on a 5K test picture it read about a third of the words. It now reads nearly all of them, so Capture Text, search in History and &lt;strong&gt;Find Secrets&lt;/strong&gt; see much more. Captures you already have are read again.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Copy and Move to Trash.&lt;/strong&gt; One press in the editor, or ⌃⌘C, puts the finished picture on the clipboard, moves the capture and its project to the Trash and closes the window.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A teleprompter you can read.&lt;/strong&gt; Its text was drawn upside down. It is the right way up now, and the last line stays until you have read it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Your keyboard stays yours.&lt;/strong&gt; After a capture, a tip, a question or the capture island, the next key goes to the app you were in. ⌘V right after a capture works, and the app you record stays active while you record it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Scrolling capture finds its way back.&lt;/strong&gt; If you scroll too fast, scroll back as it asks and the page is put together again without gaps. The last line of a page is no longer lost.&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
   <entry>
     <id>tag:framby.app,2026:release:0.11.1</id>
     <title>Framby 0.11.1 beta</title>
