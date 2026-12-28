@@ -30,6 +30,7 @@ If you are an agent on a Mac where Framby is installed, install its skill: it ex
 - Download: not published yet.
 - [Home](https://framby.app/): features, screenshots and pricing
 - [Changelog](https://framby.app/changelog/): what each release added and fixed
+- [Framby and CleanShot X](https://framby.app/compare/cleanshot-x/): prices, sharing and editing side by side, with the date they were checked
 - [Privacy policy](https://framby.app/privacy/)
 - [Support](https://framby.app/support/): support@framby.app
 - [Terms and licence agreement](https://framby.app/terms/)
